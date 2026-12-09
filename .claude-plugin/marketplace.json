@@ -1,0 +1,12 @@
+{
+  "name": "sieve-plugins",
+  "description": "Claude Code plugins for sieve",
+  "owner": { "name": "agungkes" },
+  "plugins": [
+    {
+      "name": "sieve",
+      "source": { "source": "npm", "package": "@agungkes/sieve" },
+      "description": "Keeps large tool output out of Claude's context: sandboxed execution with indexed output, full-text search, memories and a session journal. Needs Node 24.2 or newer."
+    }
+  ]
+}
